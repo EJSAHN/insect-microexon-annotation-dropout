@@ -1,0 +1,6 @@
+dataset,group,n_sp_proteins,med_cds1_bp,med_ex1_aa,med_n_region_len_aa,med_h_start_aa,med_cs_aa,pct_ex1_at_or_before_NH_junction,pct_within_2aa_of_NH_junction,pct_entire_sp_inside_ex1,spearman_ex1_vs_nlen,p_ex1_vs_nlen
+15pair_real_9orders,Micro15_Real_9orders,480,10.0,3.33,4.0,5.0,20.0,72.08,62.5,0.0,-0.0612,0.1803831074500575
+4order_ablation,Control_gt60bp,235,157.0,52.33,4.0,5.0,21.0,0.43,0.43,94.47,-0.0585,0.3719692725194166
+4order_ablation,Micro15_CPR,114,12.0,4.0,3.0,4.0,18.0,51.75,90.35,0.0,0.2552,0.006138623671976649
+4order_ablation,Micro15_NonCPR,460,10.0,3.33,3.0,4.0,20.0,62.61,71.74,0.0,0.0212,0.6496137951992016
+4order_ablation,Micro15_ALL,574,12.0,4.0,3.0,4.0,19.0,60.45,75.44,0.0,0.0463,0.26852992296807493

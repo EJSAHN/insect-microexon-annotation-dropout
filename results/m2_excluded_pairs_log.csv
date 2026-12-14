@@ -1,0 +1,2 @@
+pair_id,species,order,gcf,comparator_class,n_micro15_matched,fwd_micro15_exact_pct,fwd_micro15_dropped_pct,n_norm60_matched,fwd_norm60_exact_pct,fwd_norm60_dropped_pct,exclusion_reason
+pedhuma_6295_genbank_community,Pediculus humanus corporis,Psocodea,GCF_000006295.1,GenBank_Community,749,100.0,0.0,7412,100.0,0.0,verbatim_refseq_import_mirror (>=99.9% coordinate identity to GenBank)

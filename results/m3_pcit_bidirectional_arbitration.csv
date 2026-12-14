@@ -1,0 +1,5 @@
+category,n_loci,n_expressed_acc,n_blind_junc_supported_ge2,pct_all_supported,pct_expressed_supported
+RefSeq_only_dropped_by_Ensembl,80,17,12,15.0,70.59
+Ensembl_only_M+_dropped_by_RefSeq,116,15,1,0.86,6.67
+Ensembl_only_nonM_dropped_by_RefSeq,39,1,0,0.0,0.0
+Concordant_EXACT_control,774,360,341,44.06,94.72

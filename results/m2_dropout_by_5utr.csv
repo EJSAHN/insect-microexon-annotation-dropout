@@ -1,0 +1,10 @@
+comparator_class,ref_has_any_5utr,ref_has_5utr_up,n,dropped_pct,exact_pct
+ALL,False,False,2642,66.65,10.79
+ALL,True,False,22587,24.0,65.34
+ALL,True,True,2485,25.59,63.06
+GenBank_Community,False,False,1195,68.37,8.54
+GenBank_Community,True,False,11152,35.29,49.22
+GenBank_Community,True,True,1298,37.98,45.45
+Ensembl_Rapid_GeneBuild,False,False,1331,65.66,12.7
+Ensembl_Rapid_GeneBuild,True,False,10850,11.15,83.68
+Ensembl_Rapid_GeneBuild,True,True,1152,10.59,84.11

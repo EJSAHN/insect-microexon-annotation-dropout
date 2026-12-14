@@ -1,0 +1,41 @@
+pair_id,species,order,comparator_class,comparator_provider,fwd_micro15_dropped_pct,pred_micro15_dropped_pct_lopo
+aettumi_4675_ensembl_rapid_genebuild,Aethina tumida,Coleoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),12.14,11.26
+antgran_5725_ensembl_rapid_genebuild,Anthonomus grandis grandis,Coleoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),13.93,10.5
+cocsept_5205_ensembl_rapid_genebuild,Coccinella septempunctata,Coleoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),13.74,14.23
+haraxyr_7665_ensembl_rapid_genebuild,Harmonia axyridis,Coleoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),9.95,12.99
+anocruz_4635_ensembl_rapid_genebuild,Anopheles cruzii,Diptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),28.67,34.81
+anodarl_4745_ensembl_rapid_genebuild,Anopheles darlingi,Diptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),12.26,13.36
+anomacu_4695_ensembl_rapid_genebuild,Anopheles maculipalpis,Diptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),46.95,32.99
+anonili_7925_ensembl_rapid_genebuild,Anopheles nili,Diptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),40.99,40.19
+clodipt_8265_ensembl_rapid_genebuild,Cloeon dipterum,Ephemeroptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),11.6,15.3
+placitr_3065_ensembl_rapid_genebuild,Planococcus citri,Hemiptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),9.16,9.64
+athrosa_8135_ensembl_rapid_genebuild,Athalia rosae,Hymenoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),16.95,12.44
+bomterr_1885_ensembl_rapid_genebuild,Bombus terrestris,Hymenoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),15.69,15.59
+vesvelu_0025_ensembl_rapid_genebuild,Vespa velutina,Hymenoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),16.23,14.39
+vesvulg_5345_ensembl_rapid_genebuild,Vespula vulgaris,Hymenoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),14.02,14.35
+danplex_5715_ensembl_rapid_genebuild,Danaus plexippus,Lepidoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),8.46,11.86
+papmach_9745_ensembl_rapid_genebuild,Papilio machaon,Lepidoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),16.18,21.68
+pierapa_7795_ensembl_rapid_genebuild,Pieris rapae,Lepidoptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),12.4,16.4
+chrcarn_5395_ensembl_rapid_genebuild,Chrysoperla carnea,Neuroptera,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),21.63,26.16
+isceleg_3095_ensembl_rapid_genebuild,Ischnura elegans,Odonata,Ensembl_Rapid_GeneBuild,Ensembl Rapid (ensembl),16.79,18.23
+crysecu_1405_genbank_community,Cryptotermes secundus,Blattodea,GenBank_Community,Westfaelische Wilhelms-University,47.15,28.21
+phopyra_2855_genbank_community,Photinus pyralis,Coleoptera,GenBank_Community,Photinus pyralis genome working group,22.4,18.22
+tricast_2335_genbank_community,Tribolium castaneum,Coleoptera,GenBank_Community,Kansas State University,19.95,15.43
+droguan_5975_genbank_community,Drosophila guanche,Diptera,GenBank_Community,CNAG,9.98,19.26
+drogunu_0985_genbank_community,Drosophila gunungcola,Diptera,GenBank_Community,National Central University,28.92,18.17
+herillu_5235_genbank_community,Hermetia illucens,Diptera,GenBank_Community,CAM,13.27,18.38
+bemtaba_7505_genbank_community,Bemisia tabaci,Hemiptera,GenBank_Community,ROTHAMSTED RESEARCH,23.31,34.36
+nestenu_6465_genbank_community,Nesidiocoris tenuis,Hemiptera,GenBank_Community,NARO,21.32,30.15
+andcera_8995_genbank_community,Andrena cerasifolii,Hymenoptera,GenBank_Community,GenBank submitter,10.78,26.8
+aphgifu_5175_genbank_community,Aphidius gifuensis,Hymenoptera,GenBank_Community,CAU,20.78,32.9
+attcolo_4045_genbank_community,Atta colombica,Hymenoptera,GenBank_Community,BGI,59.51,69.43
+cotglom_0835_genbank_community,Cotesia glomerata,Hymenoptera,GenBank_Community,Milwaukee Public Museum,24.52,26.96
+dufnova_2555_genbank_community,Dufourea novaeangliae,Hymenoptera,GenBank_Community,BGI,77.76,78.69
+eufmexi_3705_genbank_community,Eufriesea mexicana,Hymenoptera,GenBank_Community,BGI,68.65,73.62
+frivari_2965_genbank_community,Frieseomelitta varia,Hymenoptera,GenBank_Community,University of Sao Paulo,47.93,25.28
+hablabo_3275_genbank_community,Habropoda laboriosa,Hymenoptera,GenBank_Community,BGI,84.89,80.62
+myczete_4055_genbank_community,Mycetomoellerius zeteki,Hymenoptera,GenBank_Community,BGI,73.64,66.07
+tracorn_4075_genbank_community,Trachymyrmex cornetzi,Hymenoptera,GenBank_Community,BGI,72.65,68.04
+trasept_4115_genbank_community,Trachymyrmex septentrionalis,Hymenoptera,GenBank_Community,BGI,71.7,64.93
+vespens_6175_genbank_community,Vespula pensylvanica,Hymenoptera,GenBank_Community,University of Otago,34.57,24.86
+chofumi_0935_genbank_community,Choristoneura fumiferana,Lepidoptera,GenBank_Community,Laurentian Forestry Centre,33.22,35.43

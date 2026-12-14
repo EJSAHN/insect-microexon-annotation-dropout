@@ -1,0 +1,8 @@
+proteome_tag,species,role,python_C_pct,compleasm_C_pct,delta_C_pp,python_S_pct,compleasm_S_pct,python_D_pct,compleasm_D_pct,python_F_pct,compleasm_F_pct,python_M_pct,compleasm_M_pct
+dromela_1215_R,Drosophila melanogaster,RefSeq (Diptera benchmark),99.71,99.93,-0.22,98.98,90.05,0.73,9.88,0.22,0.0,0.07,0.07
+trasept_4115_R,Trachymyrmex septentrionalis,RefSeq (Hymenoptera),99.41,99.63,-0.22,98.98,89.39,0.44,10.24,0.29,0.07,0.29,0.29
+trasept_4115_C,Trachymyrmex septentrionalis,GenBank BGI UTR-less (71.8% drop),96.42,96.63,-0.21,96.12,87.27,0.29,9.36,1.46,1.32,2.12,2.05
+hablabo_3275_C,Habropoda laboriosa,GenBank BGI UTR-less (84.9% drop),94.22,94.44,-0.22,93.93,85.3,0.29,9.14,2.78,2.71,3.0,2.85
+cydampl_4715_C,Cydia amplana,Ensembl Rapid BRAKER (49.9% drop),95.83,96.49,-0.66,92.9,85.81,2.93,10.68,2.49,1.9,1.68,1.61
+placitr_3065_C,Planococcus citri,Ensembl Rapid GeneBuild (20.8% drop),95.03,95.54,-0.51,87.2,79.15,7.83,16.39,0.95,0.59,4.02,3.88
+tricast_2335_C,Tribolium castaneum,GenBank Non-BGI OGS3 (21.7% drop),98.32,98.46,-0.14,97.73,87.49,0.59,10.97,1.17,1.1,0.51,0.44

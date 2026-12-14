@@ -1,0 +1,4 @@
+tag,species,order,n_pos_expressed,n_neg_expressed,TP_expressed,ExactCoord_TP_expressed,FP_expressed,Recall_expressed_pct,ExactCoord_Recall_expressed_pct,Precision_expressed_pct,ExactCoord_Prec_expressed_pct,FPR_expressed_pct
+dmel,Drosophila melanogaster,Diptera,384,313,359,355,8,93.49,92.45,97.82,96.73,2.56
+tcas,Tribolium castaneum,Coleoptera,476,369,454,446,9,95.38,93.7,98.06,96.33,2.44
+pcit,Planococcus citri,Hemiptera,352,243,331,328,4,94.03,93.18,98.81,97.91,1.65

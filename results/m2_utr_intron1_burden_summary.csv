@@ -1,0 +1,15 @@
+section,category,intron1_bin,n_micro15_dropped,n_micro15_matched,micro15_dropout_pct,share_of_all_micro15_dropouts_pct,n_ctrl60_matched,ctrl60_dropout_pct,delta_micro_minus_ctrl_pp,n_pairs,n_pairs_no_utr_capture_lt50pct,mean_pair_no_utr_capture_pct,median_pair_no_utr_capture_pct,n_pairs_long_gt_short,pct_pairs_long_gt_short,n_pairs_strict_increase,pct_pairs_strict_increase,n_annotated_drops_in_bin,n_drops_in_bin,pct_annotated_drops_in_bin
+utr_burden_19pairs,No_RefSeq_5UTR,ALL,874.0,1331.0,65.66,39.62,,,,,,,,,,,,,,
+utr_burden_19pairs,Host_Exon1_5UTR_Only,ALL,1210.0,10850.0,11.15,54.85,,,,,,,,,,,,,,
+utr_burden_19pairs,Separate_Upstream_5UTR_Exon,ALL,122.0,1152.0,10.59,5.53,,,,,,,,,,,,,,
+utr_burden_19pairs,Annotated_5UTR_Combined,ALL,1332.0,12002.0,11.1,60.38,,,,19.0,15.0,33.08,24.64,,,,,,,
+utr_x_intron1_bins,Host_Exon1_5UTR_Only,20-500bp,559.0,6913.0,8.09,,56437.0,6.65,1.43,,,,,,,,,,,
+utr_x_intron1_bins,Host_Exon1_5UTR_Only,501-2000bp,215.0,1890.0,11.38,,14039.0,8.11,3.26,,,,,,,,,,,
+utr_x_intron1_bins,Host_Exon1_5UTR_Only,2001-10000bp,238.0,1396.0,17.05,,11418.0,10.75,6.3,,,,,,,,,,,
+utr_x_intron1_bins,Host_Exon1_5UTR_Only,>10000bp,198.0,651.0,30.41,,8406.0,21.06,9.36,,,,,,,,,,,
+utr_x_intron1_bins,No_RefSeq_5UTR,20-500bp,515.0,820.0,62.8,,10084.0,29.72,33.08,,,,,,,,,,,
+utr_x_intron1_bins,No_RefSeq_5UTR,501-2000bp,209.0,311.0,67.2,,2217.0,37.03,30.17,,,,,,,,,,,
+utr_x_intron1_bins,No_RefSeq_5UTR,2001-10000bp,110.0,150.0,73.33,,1712.0,41.36,31.98,,,,,,,,,,,
+utr_x_intron1_bins,No_RefSeq_5UTR,>10000bp,40.0,50.0,80.0,,999.0,47.75,32.25,,,,,,,,,,,
+long_intron_and_pair_counts,Host_5UTR_pair_long_gt_short,>10kb_vs_20-500bp,,,,,,,,19.0,,,,16.0,84.21,6.0,31.58,,,
+long_intron_and_pair_counts,Long_Intron_gt10kb_UTR_Annotated_Dropouts,>10000bp,,,,,,,,,,,,,,,,230.0,270.0,85.19

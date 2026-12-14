@@ -1,0 +1,5 @@
+subgroup,n_pairs,mean_pct_matched_all,mean_pct_matched_micro15,mean_pct_matched_norm60,total_unmatched_micro15
+Ensembl_Rapid_BRAKER_1,1,90.18,92.93,89.58,56
+Ensembl_Rapid_GeneBuild_19,19,91.99,89.91,91.87,1464
+GenBank_BGI_7,7,88.55,88.88,88.46,481
+GenBank_NonBGI_14,14,87.3,87.0,87.0,1587

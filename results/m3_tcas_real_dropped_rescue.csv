@@ -1,0 +1,2 @@
+validation,n_dropped_evaluated,n_expressed_ex2,rescued_rna_n,rescued_rna_exact_n,rescued_orth_n,rescued_comb_n,rescued_comb_exact_n,rescued_rna_pct,rescued_rna_exact_pct,rescued_orth_pct,rescued_comb_pct,rescued_comb_exact_pct,rescued_rna_of_expressed_pct,rescued_rna_exact_of_expressed_pct
+Tcas_OGS3_dropped_rescue,118,53,37,36,8,39,37,31.36,30.51,6.78,33.05,31.36,69.81,67.92

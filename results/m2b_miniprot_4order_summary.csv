@@ -1,0 +1,5 @@
+tag,species,order,n_conserved_loci,n_micro15,micro15_exact_pct,micro15_dropped_pct,n_norm60,norm60_exact_pct,norm60_dropped_pct,odds_ratio,p_value
+dmel,Drosophila melanogaster,Diptera,6634,382,1.57,95.55,5159,24.91,32.27,45.06,2.1315521122436356e-143
+amel,Apis mellifera,Hymenoptera,7002,456,3.29,93.42,5114,33.57,30.19,32.83,4.474336997883556e-165
+tcas,Tribolium castaneum,Coleoptera,7599,519,3.28,94.61,5557,34.57,28.79,43.37,1.9192135159653224e-204
+pcit,Planococcus citri,Hemiptera,6750,467,1.5,95.72,4879,27.79,34.76,41.95,1.702749419048214e-160

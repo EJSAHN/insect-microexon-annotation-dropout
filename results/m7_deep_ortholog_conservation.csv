@@ -1,0 +1,8 @@
+anchor_species,target_species,target_order,approx_divergence_mya,n_rbh_1to1,n_anchor_micro15,n_orth_also_micro15,pct_micro15_conserved,n_anchor_ctrl60,n_ctrl60_is_micro15,pct_ctrl60_background,conservation_or,conservation_p,n_anchor_ph0_micro15,pct_ph0_micro15_conserved,pct_exact_bp_conserved,n_anchor_3bp,pct_exact_3bp_conserved
+Drosophila melanogaster,Tribolium castaneum,Coleoptera,310,5984,302,176,58.28,4690,140,2.99,45.4,6.164007146947006e-151,198,64.14,44.04,92,70.65
+Drosophila melanogaster,Bombyx mori,Lepidoptera,290,5786,285,163,57.19,4524,147,3.25,39.78,3.9896758637232255e-135,187,64.71,44.21,88,67.05
+Drosophila melanogaster,Apis mellifera,Hymenoptera,345,5781,287,169,58.89,4522,142,3.14,44.18,8.335193498716889e-144,184,67.93,45.64,91,72.53
+Drosophila melanogaster,Acyrthosiphon pisum,Hemiptera,370,5001,255,135,52.94,3900,157,4.03,26.82,1.850351951799837e-98,167,56.29,39.61,84,65.48
+Drosophila melanogaster,Periplaneta americana,Blattodea,385,6155,299,157,52.51,4827,174,3.6,29.57,1.1717573823957494e-119,192,61.46,42.14,88,70.45
+Drosophila melanogaster,Ischnura elegans,Odonata,405,5885,288,164,56.94,4597,152,3.31,38.68,6.47090360583419e-135,185,64.32,46.88,90,72.22
+Drosophila melanogaster,Thermobia domestica,Zygentoma,420,5850,284,145,51.06,4577,155,3.39,29.76,1.9016363620165642e-111,182,59.89,39.44,87,64.37

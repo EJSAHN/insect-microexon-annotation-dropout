@@ -1,0 +1,5 @@
+tag,species,order,n_micro15,micro15_sp_n,micro15_sp_pct,n_norm60,norm60_sp_n,norm60_sp_pct,sp_enrichment_or,sp_enrichment_p,ablation_sp_loss_n,ablation_sp_loss_pct,next_m_past_cs_n,next_m_past_cs_pct,med_lost_aa_all,cpr_sp_pct,cpr_ablation_sp_loss_pct,med_lost_aa_cpr
+amel,Apis mellifera,Hymenoptera,349,82,23.5,300,38,12.67,2.117,0.00037955803534755247,74,90.24,60,73.17,38.0,100.0,100.0,161.5
+dmel,Drosophila melanogaster,Diptera,703,299,42.53,300,79,26.33,2.07,1.1910770659495314e-06,269,89.97,233,77.93,58.0,100.0,88.33,141.0
+pcit,Planococcus citri,Hemiptera,350,88,25.14,300,61,20.33,1.316,0.16063390747211476,72,81.82,55,62.5,34.5,100.0,87.5,131.0
+tcas,Tribolium castaneum,Coleoptera,349,105,30.09,300,57,19.0,1.835,0.001411580366470348,91,86.67,84,80.0,55.0,100.0,85.0,172.5

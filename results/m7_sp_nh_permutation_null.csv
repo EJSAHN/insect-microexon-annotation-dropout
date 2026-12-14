@@ -1,0 +1,6 @@
+dataset,group,n_sp_proteins,obs_mean_abs_dist_aa,null_mean_abs_dist_aa,delta_mad_obs_minus_null_aa,perm_p_tighter_mad,obs_pct_within_2aa,null_pct_within_2aa,perm_p_within_2aa,obs_pct_le_nstop,null_pct_le_nstop,perm_p_le_nstop,spearman_rho,spearman_p,n_permutations
+4order_ablation,Micro15_CPR,114,1.0702,1.2871,-0.2169,0.00014,90.35,88.49,0.245518,51.75,47.52,0.050159,0.2552,0.006138623671976649,100000
+4order_ablation,Micro15_NonCPR,460,2.2029,2.2839,-0.081,0.03537,71.74,69.61,0.094599,62.61,62.16,0.394226,0.0212,0.6496137951992016,100000
+4order_ablation,Micro15_ALL,574,1.9779,2.0942,-0.1162,0.0013,75.44,72.79,0.02771,60.45,58.99,0.113619,0.0463,0.26852992296807493,100000
+15pair_real_9orders,Micro15_Real_9orders,480,2.9708,3.0644,-0.0936,0.01952,62.5,59.87,0.050299,72.08,68.57,0.00277,-0.0612,0.1803831074500575,100000
+4order_ablation,Control_gt60bp,235,81.1943,81.0397,0.1545,0.867231,0.43,0.15,0.309787,0.43,0.45,0.737343,-0.0585,0.3719692725194166,100000

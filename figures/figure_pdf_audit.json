@@ -1,0 +1,58 @@
+[
+  {
+    "file": "Fig1_PanInsect_Microexon_Architecture.pdf",
+    "width_in": 5.92,
+    "height_in": 5.85,
+    "min_base_font_pt": 6.0,
+    "width_ok": true,
+    "font_ok": true
+  },
+  {
+    "file": "Fig2_Evolutionary_Conservation_and_Modularity.pdf",
+    "width_in": 5.62,
+    "height_in": 4.96,
+    "min_base_font_pt": 6.0,
+    "width_ok": true,
+    "font_ok": true
+  },
+  {
+    "file": "Fig3_CrossPipeline_Dropout_Landscape.pdf",
+    "width_in": 5.29,
+    "height_in": 5.05,
+    "min_base_font_pt": 6.0,
+    "width_ok": true,
+    "font_ok": true
+  },
+  {
+    "file": "Fig4_Completeness_5MEI_and_Prediction.pdf",
+    "width_in": 5.6,
+    "height_in": 5.18,
+    "min_base_font_pt": 6.0,
+    "width_ok": true,
+    "font_ok": true
+  },
+  {
+    "file": "Fig5_Mechanistic_Drivers_Regression.pdf",
+    "width_in": 5.7,
+    "height_in": 4.74,
+    "min_base_font_pt": 6.0,
+    "width_ok": true,
+    "font_ok": true
+  },
+  {
+    "file": "Fig6_FPR_Audit_and_MultiEvidence_Rescue.pdf",
+    "width_in": 5.32,
+    "height_in": 4.73,
+    "min_base_font_pt": 6.0,
+    "width_ok": true,
+    "font_ok": true
+  },
+  {
+    "file": "Fig7_SignalPeptide_Methionine_Proteomics.pdf",
+    "width_in": 5.35,
+    "height_in": 4.75,
+    "min_base_font_pt": 6.0,
+    "width_ok": true,
+    "font_ok": true
+  }
+]

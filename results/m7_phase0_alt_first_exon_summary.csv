@@ -1,0 +1,6 @@
+category,n_genes,n_multi_isoform_genes,pct_multi_isoform,n_alt_cds1,pct_alt_cds1_all,n_alt_ex1,pct_alt_ex1_all,pct_alt_cds1_given_multi_iso,pct_alt_ex1_given_multi_iso
+Micro15_Phase0,33336,7979,23.94,4284,12.85,6135,18.4,53.69,76.89
+Micro15_Phase12,21871,7272,33.25,4489,20.52,5844,26.72,61.73,80.36
+Ctrl60_Phase0,233359,78741,33.74,27322,11.71,61651,26.42,34.7,78.3
+Ctrl60_Phase12,339116,112383,33.14,41349,12.19,88015,25.95,36.79,78.32
+Mid16_60,155098,52949,34.14,26381,17.01,41064,26.48,49.82,77.55

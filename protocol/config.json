@@ -1,0 +1,61 @@
+{
+  "project_slug": "insect-microexon-annotation-dropout",
+  "random_seed": 202604,
+  "microexon_max_bp": 15,
+  "min_intron1_bp": 20,
+  "max_scan_intron_bp": 10000,
+  "normal_control_min_bp": 60,
+  "q3_neg_long_min_bp": 100,
+  "q3_neg_sample_n": 500,
+  "q3_min_junc_reads": 2,
+  "q3_ortholog_evalue": 1e-5,
+  "q3_ortholog_min_blosum": 4.0,
+  "q3_ortholog_min_pwm": 4.0,
+  "pfam_families": {
+    "PF00379": "Chitin_bind_4_CPR",
+    "PF01607": "CBM_14_CPAP",
+    "PF00079": "Serpin",
+    "PF00091": "Tubulin",
+    "PF01092": "Ribosomal_S6e",
+    "PF03392": "OS-D_CSP",
+    "PF01395": "PBP_GOBP_OBP",
+    "PF00089": "Trypsin_SP",
+    "PF00059": "Lectin_C",
+    "PF01510": "Amidase_2_PGRP",
+    "PF00722": "Glyco_hydro_16_GNBP",
+    "PF01097": "Defensin_2",
+    "PF00272": "Cecropin",
+    "PF00062": "Lys_Lysozyme",
+    "PF00031": "Cystatin",
+    "PF00067": "p450_CYP",
+    "PF00135": "COesterase",
+    "PF02949": "7tm_6_OR",
+    "PF08395": "7tm_7_GR",
+    "PF00047": "Ig_domain"
+  },
+  "q3_rnaseq_species": {
+    "dmel": {
+      "species": "Drosophila melanogaster",
+      "order": "Diptera",
+      "gcf": "GCF_000001215.4",
+      "sra_runs": ["SRR40233927", "DRR1254713"],
+      "spots_per_run": 1500000
+    },
+    "tcas": {
+      "species": "Tribolium castaneum",
+      "order": "Coleoptera",
+      "gcf": "GCF_000002335.3",
+      "sra_runs": ["SRR37519217", "DRR1227890"],
+      "spots_per_run": 1500000
+    },
+    "pcit": {
+      "species": "Planococcus citri",
+      "order": "Hemiptera",
+      "gcf": "GCF_950023065.1",
+      "sra_runs": ["SRR34956225", "SRR34956229", "SRR34956234"],
+      "spots_per_run": 1500000,
+      "replaced_sra_runs_note": "Initial SRA candidates SRR36220381/SRR36220387/SRR36220379 were mitochondrial MSR-Seq tRNA libraries yielding 0% nuclear alignment and were replaced with poly(A)+ body, bacteriome, and gut mRNA-seq runs."
+    }
+  },
+  "github_repo_slug": "insect-microexon-annotation-dropout"
+}

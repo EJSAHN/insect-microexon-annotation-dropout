@@ -1,0 +1,5 @@
+comparator_class,n_pairs,n_orders,total_micro15_loci,total_norm60_loci,mean_micro15_drop_pct,median_micro15_drop_pct,min_micro15_drop_pct,max_micro15_drop_pct,mean_norm60_drop_pct,mean_delta_pp,median_delta_pp,win_count,p_signflip,p_wilcoxon,mean_comp_non_m_pct,mean_rev_refseq_drop_m_only_pct
+ALL,41,9,27714,300396,30.6,21.32,8.46,84.89,14.21,16.39,9.67,41/41,9.094947017729282e-13,9.094947017729282e-13,4.67,17.68
+GenBank_Community,21,6,13645,148357,41.28,33.22,9.98,84.89,16.38,24.9,13.97,21/21,9.5367431640625e-07,9.5367431640625e-07,0.0,15.61
+Ensembl_Rapid_GeneBuild,19,8,13333,143967,17.78,14.02,8.46,46.95,11.2,6.58,4.96,19/19,3.814697265625e-06,3.814697265625e-06,10.08,20.32
+Ensembl_Rapid_BRAKER,1,1,736,8072,49.86,49.86,49.86,49.86,25.69,24.17,24.17,1/1,,,0.0,11.18

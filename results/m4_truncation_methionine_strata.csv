@@ -1,0 +1,18 @@
+section,stratum,n_total,n_subset_a,n_subset_b,n_subset_c,n_subset_d,pct_primary,notes,trunc_status,median_lost_aa,n_H_first_1to3_nt,n_H_first_1to2_nt,pct_primary_definition
+real_pairs_phobius,DROPPED_MICRO15,353,193.0,158.0,59.0,2.0,71.39,"n_total=ref_SP+, a=lost_SP, b=retained_anchored, c=shifted, d=retained_unanchored",,,,,100*(a+c)/n_total
+real_pairs_phobius,EXACT_MICRO15,127,0.0,127.0,1.0,0.0,0.79,"n_total=ref_SP+, a=lost_SP, b=retained_anchored, c=shifted, d=retained_unanchored",,,,,100*(a+c)/n_total
+ablation_phobius_decomposition,ALL_4orders_ref_SP_pos,574,257.0,8.0,309.0,241.0,88.15,"a=no_eligible_M, b=rem_lt20aa, c=trunc_input_keys, d=no_recorded_positive_SP_call","input keys only, trunc_ok unavailable",,,,100*(a+b+d)/n_total
+methionine_65sp_medians,Other_le15bp_65sp,65,,,,,,Median of species medians (65 valid species),,40.0,,,
+methionine_65sp_medians,CPAP_PF01607_valid_sp,64,,,,,,Median of species medians (64 valid species),,70.5,,,
+methionine_65sp_medians,CPR_PF00379_65sp,65,,,,,,Median of species medians (65 valid species),,148.0,,,
+peptideatlas_met_strata,dmel_CPR_le15,58,40.0,18.0,8.0,0.0,68.97,"n_total=MS_detected, a=no_eligible_M(all_lost), b=has_eligible_M, c=has_M_lose_ge1, d=has_M_lose_all",,,,,100*(a+d)/n_total
+peptideatlas_met_strata,dmel_NonCPR_le15,587,117.0,470.0,332.0,12.0,21.98,"n_total=MS_detected, a=no_eligible_M(all_lost), b=has_eligible_M, c=has_M_lose_ge1, d=has_M_lose_all",,,,,100*(a+d)/n_total
+peptideatlas_met_strata,dmel_Norm_gt60,7493,421.0,7072.0,6210.0,442.0,11.52,"n_total=MS_detected, a=no_eligible_M(all_lost), b=has_eligible_M, c=has_M_lose_ge1, d=has_M_lose_all",,,,,100*(a+d)/n_total
+peptideatlas_met_strata,amel_CPR_le15,22,14.0,8.0,1.0,0.0,63.64,"n_total=MS_detected, a=no_eligible_M(all_lost), b=has_eligible_M, c=has_M_lose_ge1, d=has_M_lose_all",,,,,100*(a+d)/n_total
+peptideatlas_met_strata,amel_NonCPR_le15,247,30.0,217.0,106.0,16.0,18.62,"n_total=MS_detected, a=no_eligible_M(all_lost), b=has_eligible_M, c=has_M_lose_ge1, d=has_M_lose_all",,,,,100*(a+d)/n_total
+peptideatlas_met_strata,amel_Norm_gt60,1979,77.0,1902.0,1156.0,232.0,15.61,"n_total=MS_detected, a=no_eligible_M(all_lost), b=has_eligible_M, c=has_M_lose_ge1, d=has_M_lose_all",,,,,100*(a+d)/n_total
+peptideatlas_short_remainders,Dmel_plus_Amel_rem_1to19aa,155,32.0,123.0,,,20.65,Detected genes with 1-19 aa remaining after first eligible M (a=retained >=1 match; proves no <20aa cutoff in PeptideAtlas),,,,,100*a/n_total
+sp_nh_exact_counts,Micro15_CPR,114,59.0,31.0,0.0,,51.75,"dataset=4order_ablation, a=(L<=3N), b=(L=3N+3, one full H codon), c=(L>=3C, entire SP in ex1)",,,31.0,0.0,100*a/n_total
+sp_nh_exact_counts,Micro15_NonCPR,460,288.0,67.0,0.0,,62.61,"dataset=4order_ablation, a=(L<=3N), b=(L=3N+3, one full H codon), c=(L>=3C, entire SP in ex1)",,,81.0,14.0,100*a/n_total
+sp_nh_exact_counts,Micro15_Real_9orders,480,346.0,43.0,0.0,,72.08,"dataset=15pair_real_9orders, a=(L<=3N), b=(L=3N+3, one full H codon), c=(L>=3C, entire SP in ex1)",,,56.0,13.0,100*a/n_total
+sp_nh_exact_counts,Control_gt60bp,235,1.0,1.0,222.0,,0.43,"dataset=4order_ablation, a=(L<=3N), b=(L=3N+3, one full H codon), c=(L>=3C, entire SP in ex1)",,,1.0,0.0,100*a/n_total

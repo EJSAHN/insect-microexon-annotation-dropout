@@ -1,0 +1,6 @@
+group,dropout_mode,n_pairs,ref_sp_n,ref_sp_pct,sp_loss_n,sp_loss_pct,sp_to_tm_n,sp_retained_anchored_n,cs_shifted_n,cs_shifted_pct_of_retained,any_sp_disruption_pct,ref_nosp_n,sp_gain_n,sp_gain_pct
+DROPPED_MICRO15,ALL,1442,353,24.48,193,54.67,18,158,59,37.34,71.39,1089,78,7.16
+DROPPED_MICRO15,DROPPED_DOWNSTREAM_ATG_TRUNC,1076,241,22.4,137,56.85,8,102,41,40.2,73.86,835,41,4.91
+DROPPED_MICRO15,DROPPED_INTRONIC_EXTENSION,117,30,25.64,6,20.0,3,24,4,16.67,33.33,87,14,16.09
+DROPPED_MICRO15,DROPPED_OTHER_UPSTREAM,249,82,32.93,50,60.98,7,32,14,43.75,78.05,167,23,13.77
+EXACT_MICRO15,ALL,375,127,33.87,0,0.0,0,127,1,0.79,0.79,248,0,0.0

@@ -1,0 +1,16 @@
+comparator_class,intron1_bin,n,dropped_pct,exact_pct,trunc_pct,intron_ext_pct
+ALL,20-100bp,7320,18.5,73.05,12.39,2.38
+ALL,101-500bp,9016,28.23,61.12,19.45,4.51
+ALL,501-2000bp,5710,32.24,52.4,23.08,4.66
+ALL,2001-10000bp,3813,33.62,51.64,25.6,3.8
+ALL,>10000bp,1855,42.91,42.64,35.53,3.45
+GenBank_Community,20-100bp,3375,23.5,65.45,16.18,3.5
+GenBank_Community,101-500bp,4295,42.65,42.49,29.01,7.87
+GenBank_Community,501-2000bp,3095,42.1,37.87,30.05,6.59
+GenBank_Community,2001-10000bp,1948,43.22,35.42,32.55,5.7
+GenBank_Community,>10000bp,932,50.97,30.58,42.6,4.18
+Ensembl_Rapid_GeneBuild,20-100bp,3830,12.95,80.94,8.04,1.28
+Ensembl_Rapid_GeneBuild,101-500bp,4499,13.8,79.97,9.67,1.36
+Ensembl_Rapid_GeneBuild,501-2000bp,2408,18.52,72.92,13.41,2.08
+Ensembl_Rapid_GeneBuild,2001-10000bp,1749,21.33,71.93,16.24,1.72
+Ensembl_Rapid_GeneBuild,>10000bp,847,31.88,59.62,25.5,2.72

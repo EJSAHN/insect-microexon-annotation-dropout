@@ -1,0 +1,9 @@
+stratum_type,stratum,n_dropped_busco_micro15,n_still_complete,pct_still_complete,n_fragmented,pct_fragmented,n_missing,pct_missing
+ALL,ALL_41_pairs,826,785,95.04,33,4.0,8,0.97
+subgroup,Ensembl_Rapid_BRAKER_1,30,28,93.33,2,6.67,0,0.0
+subgroup,Ensembl_Rapid_GeneBuild_19,109,105,96.33,2,1.83,2,1.83
+subgroup,GenBank_BGI_7,480,460,95.83,14,2.92,6,1.25
+subgroup,GenBank_NonBGI_14,207,192,92.75,15,7.25,0,0.0
+fate,DROPPED_DOWNSTREAM_ATG_TRUNC,569,535,94.02,28,4.92,6,1.05
+fate,DROPPED_INTRONIC_EXTENSION,159,159,100.0,0,0.0,0,0.0
+fate,DROPPED_OTHER_UPSTREAM,98,91,92.86,5,5.1,2,2.04

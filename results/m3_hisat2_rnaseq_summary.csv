@@ -1,0 +1,4 @@
+tag,species,order,sra_runs,spots_per_run_cap,total_read_pairs,overall_alignment_pct,unique_blind_junctions,total_junction_reads
+dmel,Drosophila melanogaster,Diptera,"SRR40233927, DRR1254713",1500000,3000000,93.71,39949,1377250
+tcas,Tribolium castaneum,Coleoptera,"SRR37519217, DRR1227890",1500000,3000000,90.02,60223,1468535
+pcit,Planococcus citri,Hemiptera,"SRR34956225, SRR34956229, SRR34956234",1500000,4500000,77.54,68399,3406279

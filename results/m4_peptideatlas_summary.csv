@@ -1,0 +1,9 @@
+tag,species,pa_total_unique_peptides,subset,n_genes,n_ms_detected,pct_ms_detected,n_genes_lose_ge1_pep,pct_genes_lose_ge1_pep,n_genes_lose_all_peps,pct_genes_lose_all_peps,total_ms_peps,total_ms_peps_lost,pct_ms_peps_lost,n_peps_span_ex1_ex2_junc,med_lost_aa,iqr_lost_aa,med_lost_aa_ms_detected
+dmel,Drosophila melanogaster,536704,MICRO_LE15_ALL,704,645,91.62,497,77.05,169,26.2,31944,9169,28.7,303,58.0,19-126,58.0
+dmel,Drosophila melanogaster,536704,MICRO_LE15_CPR,60,58,96.67,48,82.76,40,68.97,2631,1937,73.62,4,141.0,92-190,141.0
+dmel,Drosophila melanogaster,536704,MICRO_LE15_NONCPR,644,587,91.15,449,76.49,129,21.98,29313,7232,24.67,299,52.5,19-113,52.0
+dmel,Drosophila melanogaster,536704,NORM_GT60_ALL,8540,7493,87.74,6631,88.5,863,11.52,357071,99045,27.74,8394,122.0,75-213,122.0
+amel,Apis mellifera,35074,MICRO_LE15_ALL,596,269,45.13,151,56.13,60,22.3,2873,880,30.63,18,35.5,12-99,45.0
+amel,Apis mellifera,35074,MICRO_LE15_CPR,25,22,88.0,15,68.18,14,63.64,309,270,87.38,0,133.0,16-216,118.5
+amel,Apis mellifera,35074,MICRO_LE15_NONCPR,571,247,43.26,136,55.06,46,18.62,2564,610,23.79,18,35.0,11-91,44.0
+amel,Apis mellifera,35074,NORM_GT60_ALL,6883,1979,28.75,1233,62.3,309,15.61,23496,5624,23.94,568,102.0,67-161,97.0

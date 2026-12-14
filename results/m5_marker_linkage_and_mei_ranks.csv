@@ -1,0 +1,25 @@
+section,metric,numerator,denominator,pct_or_value,notes,count_unit,value_unit
+custom_marker_units,all_41_pairs_locus_records,785,826,95.04,RefSeq Complete markers linked to dropped 1-15 bp loci,locus record,percent
+custom_marker_units,all_41_pairs_unique_pair_x_marker,780,821,95.01,One count per assembly pair x marker group,assembly pair x marker group,percent
+custom_marker_units,excl_BGI_34_pairs_locus_records,325,346,93.93,Excluding 7 BGI UTR-less comparisons,locus record,percent
+official_compleasm_id_linkage,official_compleasm_binary_agreement,188,188,100.0,Binary Complete agreement across 5 calibrated comparator proteomes,locus record,percent
+official_compleasm_id_linkage,official_compleasm_complete_locus_records,178,188,94.68,Official compleasm Complete calls among 188 locus records,locus record,percent
+official_compleasm_id_linkage,official_compleasm_complete_unique_pair_x_marker,177,187,94.65,Unique pair x marker groups,assembly pair x marker group,percent
+official_compleasm_id_linkage,official_complete_single_exact_id,135,178,75.84,Single hit with exact literal comparator protein ID,locus record,percent
+official_compleasm_id_linkage,official_complete_single_version_norm_only,24,178,13.48,Single hit matching after stripping terminal .digits version suffix,locus record,percent
+official_compleasm_id_linkage,official_complete_single_total_norm,159,178,89.33,Single hit matching literally or after version normalization,locus record,percent
+official_compleasm_id_linkage,official_complete_multi_hit_norm,14,178,7.87,Multiple hits including version-normalized comparator protein ID,locus record,percent
+official_compleasm_id_linkage,official_complete_other_id_only,5,178,2.81,Complete call supplied only by non-matching protein ID(s),locus record,percent
+official_compleasm_id_linkage,official_complete_literal_id_any,145,178,81.46,Single + multi hits matching exact literal comparator protein ID,locus record,percent
+official_compleasm_id_linkage,official_complete_norm_id_any,173,178,97.19,Single + multi hits matching after version normalization,locus record,percent
+official_compleasm_id_linkage,official_complete_excl_BGI_norm_id,39,42,92.86,Non-BGI Complete calls matching comparator ID (version-normalized),locus record,percent
+official_compleasm_id_linkage,official_complete_excl_BGI_single_norm,31,42,73.81,Non-BGI Single hits matching comparator ID (version-normalized),locus record,percent
+marker_phobius_overlap,marker_x_phobius_overlap_all,67,71,94.37,Complete calls among discrepant loci present in both marker and Phobius tables,locus record,percent
+marker_phobius_overlap,marker_x_phobius_ref_sp_complete,7,7,100.0,RefSeq SP+ overlapping loci scored Complete in comparator,locus record,percent
+marker_phobius_overlap,marker_x_phobius_ref_sp_complete_and_lost,5,7,71.43,"Cydia amplana XP_063372604.1 (3 bp, 119 aa, CS=18) vs BRAKERNAPP00005019095 (108 aa, SP=False), marker 146677at50557 Single hit BRAKERNAPP00005019095.1 after version normalization",locus record,percent
+exploratory_nonBGI_budget10,nonBGI34_top10_caught_by_5MEI_composite,7,10,70.0,Lowest 10 of 34 non-BGI builds by 5'-MEI composite,build,percent
+exploratory_nonBGI_budget10,nonBGI34_top10_caught_by_5MEI_gff,6,10,60.0,Lowest 10 of 34 non-BGI builds by 5'-MEI_gff,build,percent
+exploratory_nonBGI_budget10,nonBGI34_top10_caught_by_5MEI_cpr,6,10,60.0,Lowest 10 of 34 non-BGI builds by CPR 1-15 bp prevalence,build,percent
+exploratory_nonBGI_budget10,nonBGI34_top10_caught_by_completeness_min,4,10,40.0,Lowest 10 by completeness (tie at 95.03% -> 4-5/10),build,percent
+exploratory_nonBGI_budget10,nonBGI34_top10_caught_by_completeness_max,5,10,50.0,Upper bound at 95.03% completeness tie,build,percent
+exploratory_nonBGI_budget10,nonBGI34_overlap_5MEI_vs_completeness_lists,2,10,20.0,Shared builds between lowest-10 5'-MEI and completeness lists (2-2),build,percent

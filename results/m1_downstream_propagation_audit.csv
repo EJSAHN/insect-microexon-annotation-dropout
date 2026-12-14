@@ -1,0 +1,8 @@
+downstream_module,n_records,n_overlap_changed_genes
+M4_4order_ablation_phobius,1751,0
+M4_real_pairs_phobius,1817,0
+M4_PeptideAtlas_dmel,9244,0
+M4_PeptideAtlas_amel,7479,0
+M3_dmel_all_changed_genes,0,0
+M3_tcas_all_changed_genes,6,2
+M3_pcit_all_changed_genes,0,0

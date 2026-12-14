@@ -1,0 +1,5 @@
+subgroup,n_pairs,n_orders,mean_micro15_drop_pct,median_micro15_drop_pct,mean_norm60_drop_pct,mean_delta_pp,win_count,p_signflip
+GenBank_BGI_7,7,1,72.69,72.65,21.61,51.07,7/7,0.015625
+GenBank_NonBGI_14,14,6,25.58,22.85,13.77,11.81,14/14,0.0001220703125
+Ensembl_Rapid_GeneBuild_19,19,8,17.78,14.02,11.2,6.58,19/19,3.814697265625e-06
+Ensembl_Rapid_BRAKER_1,1,1,49.86,49.86,25.69,24.17,1/1,

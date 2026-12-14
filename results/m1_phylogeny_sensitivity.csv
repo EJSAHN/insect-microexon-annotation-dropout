@@ -1,0 +1,4 @@
+analysis,n_units,spearman_rho,ci95_low_or_p025,ci95_high_or_p975,p_value,pct_significant_p05
+Species_level_all65,65,0.695,,,1.3411526426619055e-10,100.0
+Order_medians_all17,17,0.8554,,,1.2029379167269173e-05,100.0
+Balanced_1perOrder_2000x_resample,17,0.8627,0.6936,0.9289,8.317125318327623e-06,100.0
