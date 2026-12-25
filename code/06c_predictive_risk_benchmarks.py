@@ -2,7 +2,7 @@
 """Module 6: Out-of-Sample Dropout Risk Prediction & Cross-Paradigm Generalization.
 Evaluates strict Leave-One-Order-Out (9-fold LOOO), Leave-One-Pair-Out (40-fold LOPO),
 pair-level dropout prediction, and Zero-Shot Unseen Pipeline Transfer (BRAKER + exact
-27,985-locus 4-order miniprot benchmark) using frozen per-locus tables and Pfam annotations."""
+27,980-locus 4-order miniprot benchmark) using frozen per-locus tables and Pfam annotations."""
 import gzip
 import json
 import os
@@ -163,7 +163,7 @@ m_h_s40 = make_hgb().fit(df40[STRUCT_COLS].values, df40["y"].values)
 p_brk_lr = m_s_40.predict_proba(df_brk[STRUCT_COLS].values)[:, 1]
 p_brk_hgb = m_h_s40.predict_proba(df_brk[STRUCT_COLS].values)[:, 1]
 
-# 4. Zero-Shot Transfer to EXACT 27,985-locus 4-Order miniprot Benchmark (same match rule as 04b)
+# 4. Zero-Shot Transfer to EXACT 27,980-locus 4-Order miniprot Benchmark (same match rule as 04b)
 def parse_miniprot_gff(path):
     tx_cds = defaultdict(list)
     tx_meta = {}

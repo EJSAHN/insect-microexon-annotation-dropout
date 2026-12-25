@@ -567,16 +567,17 @@ def make_fig4():
     rho_m_nb = float(bm.loc["mei_composite", "spearman_excl_BGI_34pairs"])
     axC.axvline(0.50, color=OI["grey"], linestyle=":", linewidth=0.8)
     axC.text(
-        0.24, 24,
-        f"BGI (7): {bgi_s['mei_composite'].mean():.2f}\nvs other GB (14): {nbgi_s['mei_composite'].mean():.2f}\n"
+        0.21, 24,
+        f"BGI (7): {bgi_s['mei_composite'].mean():.2f}\nOther GB (14): {nbgi_s['mei_composite'].mean():.2f}\n"
         + r"($\it{P}$ = " + fmt_sci_unicode(p_bgi_mei) + ")",
         ha="center", va="center", fontsize=6.0,
-        color=OI["vermilion"], bbox=dict(boxstyle="round,pad=0.22", facecolor="white", edgecolor="#e0b0a0", lw=0.6),
+        color=OI["vermilion"], bbox=dict(boxstyle="round,pad=0.18", facecolor="white", edgecolor="#e0b0a0", lw=0.6),
     )
     axC.text(0.96, 0.94, rf"All 41: $\rho$ = {rho_m:.3f}" + "\n" + rf"Excl. BGI: $\rho$ = {rho_m_nb:.2f}",
              transform=axC.transAxes, ha="right", va="top", fontsize=6.0,
              bbox=dict(boxstyle="round,pad=0.2", facecolor="white", edgecolor="#cccccc", lw=0.5))
-    axC.set_xlim(-0.02, 1.06)
+    axC.set_xlim(-0.09, 1.06)
+    axC.set_xticks([0.0, 0.2, 0.4, 0.6, 0.8, 1.0])
     axC.set_ylim(0, 94)
     axC.set_xlabel("Reference-free 5'-MEI score", fontsize=6.9)
     axC.set_ylabel("Matched 1–15 bp dropout (%)", fontsize=6.9)
