@@ -239,7 +239,7 @@ for idx, sp in enumerate(valid_species, 1):
         "gcf": sp["gcf"], "assembly_level": sp["assembly_level"], "genome_mb": sp["genome_mb"],
         "n_canon_genes": n_canon, "n_complete_genes": n_comp, "n_multi_cds": n_multi,
         "n_micro_1to15": len(micro),
-        "pct_micro_1to15": round(100.0 * len(micro) / max(n_multi, 1), 3),
+        "pct_micro_1to15": round(100.0 * len(micro) / max(n_multi, 1), 6),
         "n_any_iso_micro15": int(df_multi["any_iso_micro15"].sum()),
         "pct_any_iso_micro15": round(100.0 * df_multi["any_iso_micro15"].mean(), 3),
         "n_ph0_3to15": len(ph0),

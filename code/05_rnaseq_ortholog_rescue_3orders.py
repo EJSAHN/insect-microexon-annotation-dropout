@@ -589,14 +589,14 @@ def run_benchmark_for_species(tag, gcf):
             "n_pos": len(pos), "n_neg_long": len(neg),
             "pos_expressed_pct": round(100.0 * len(pos_exp) / max(len(pos), 1), 2),
             "method": mname, "TP": tp, "FP": fp, "FN": fn, "TN": tn,
-            "FPR_real_long_pct": round(fpr, 2),
-            "FPR_dinuc_shuf_pct": round(sfpr, 2),
-            "Precision_gene_pct": round(prec, 2),
-            "Recall_gene_pct": round(rec, 2),
-            "F1_gene": round(f1, 2),
+            "FPR_real_long_pct": round(fpr, 4),
+            "FPR_dinuc_shuf_pct": round(sfpr, 4),
+            "Precision_gene_pct": round(prec, 4),
+            "Recall_gene_pct": round(rec, 4),
+            "F1_gene": round(f1, 4),
             "ExactCoord_TP": etp,
-            "ExactCoord_Recall_pct": round(erec, 2),
-            "ExactCoord_Prec_pct": round(eprec, 2),
+            "ExactCoord_Recall_pct": round(erec, 4),
+            "ExactCoord_Prec_pct": round(eprec, 4),
         })
 
     # Expressed-only RNA-seq stats

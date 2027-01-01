@@ -115,7 +115,7 @@ def make_fig1():
         axA.scatter(pts, yi + np.array(jitter), s=10, color=c, edgecolors="white", linewidths=0.3, zorder=4)
     pooled_bg = 100.0 * sp["n_micro_1to15"].sum() / sp["n_multi_cds"].sum()
     axA.axvline(pooled_bg, color=OI["dark"], linestyle="--", linewidth=0.8, zorder=2)
-    axA.text(pooled_bg + 0.18, len(orders) - 0.12, f"Mean {pooled_bg:.2f}%", fontsize=6.1, color=OI["dark"], va="bottom", ha="left")
+    axA.text(pooled_bg + 0.14, len(orders) - 0.12, f"Pooled {pooled_bg:.2f}%", fontsize=6.0, color=OI["dark"], va="bottom", ha="left")
     ylabels = [f"{o} ({int(ord_df.loc[o, 'n_species'])})" for o in orders]
     axA.set_yticks(y_pos)
     axA.set_yticklabels(ylabels, fontsize=6.4)

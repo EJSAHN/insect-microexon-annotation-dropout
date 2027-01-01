@@ -82,10 +82,11 @@ if len(mirrors):
 df_ps.to_csv(ps41_path, index=False)
 
 # ---------------------------------------------------------------------
-# 2. Load all 41 independent matched FWD tables + record conditional locus match rates
+# 2. Load all 41 independent matched FWD/REV tables + record exact unrounded pair rates & match rates
 # ---------------------------------------------------------------------
 dfs = []
 match_rate_rows = []
+exact_pair_rates = {}
 for _, row in df_ps.iterrows():
     p = os.path.join(PROC_M2, f"{row['pair_id']}_fwd.csv")
     d = pd.read_csv(p)
@@ -110,6 +111,24 @@ for _, row in df_ps.iterrows():
     })
 
     m = d_m[d_m["matched"]].copy()
+    m_mic = m[m["ref_cds1_len"] <= 15]
+    m_nrm = m[m["ref_cds1_len"] > 60]
+    p_rev = os.path.join(PROC_M2, f"{row['pair_id']}_rev.csv")
+    d_rev = pd.read_csv(p_rev)
+    r_mic = d_rev[(d_rev["matched"]) & (d_rev["ref_cds1_len"] <= 15)]
+    r_mic_m = r_mic[r_mic["ref_starts_m"]]
+    if "ref_start_status" in d_rev.columns:
+        non_m_exact = 100.0 * float((r_mic["ref_start_status"] == "NON_M").mean()) if len(r_mic) else 0.0
+    else:
+        non_m_exact = 100.0 * float((~r_mic["ref_starts_m"]).mean()) if len(r_mic) else 0.0
+    exact_pair_rates[row["pair_id"]] = {
+        "mic_drop": 100.0 * float(m_mic["dropped"].mean()),
+        "nrm_drop": 100.0 * float(m_nrm["dropped"].mean()),
+        "delta_pp": 100.0 * float(m_mic["dropped"].mean() - m_nrm["dropped"].mean()),
+        "rev_non_m": non_m_exact,
+        "rev_drop_m": 100.0 * float(r_mic_m["dropped"].mean()) if len(r_mic_m) else 0.0,
+    }
+
     m["pair_id"] = row["pair_id"]
     m["slug"] = row["slug"]
     m["species"] = row["species"]
@@ -159,14 +178,18 @@ def exact_signflip_p(diffs):
 
 
 # ---------------------------------------------------------------------
-# 3. Pipeline-class & Subgroup summaries (41 pairs across 9 orders)
+# 3. Pipeline-class & Subgroup summaries (41 pairs across 9 orders; full-precision per-pair rates)
 # ---------------------------------------------------------------------
 pipe_rows = []
 for cls in ["ALL", "GenBank_Community", "Ensembl_Rapid_GeneBuild", "Ensembl_Rapid_BRAKER"]:
     sub = df_ps if cls == "ALL" else df_ps[df_ps["comparator_class"] == cls]
     if not len(sub):
         continue
-    diffs = (sub["fwd_micro15_dropped_pct"] - sub["fwd_norm60_dropped_pct"]).values
+    mic_arr = np.array([exact_pair_rates[pid]["mic_drop"] for pid in sub["pair_id"]], dtype=float)
+    nrm_arr = np.array([exact_pair_rates[pid]["nrm_drop"] for pid in sub["pair_id"]], dtype=float)
+    diffs = np.array([exact_pair_rates[pid]["delta_pp"] for pid in sub["pair_id"]], dtype=float)
+    nonm_arr = np.array([exact_pair_rates[pid]["rev_non_m"] for pid in sub["pair_id"]], dtype=float)
+    revm_arr = np.array([exact_pair_rates[pid]["rev_drop_m"] for pid in sub["pair_id"]], dtype=float)
     k = len(sub)
     wins = int(np.sum(diffs > 0))
     p_sf = exact_signflip_p(diffs) if k >= 2 else np.nan
@@ -175,18 +198,18 @@ for cls in ["ALL", "GenBank_Community", "Ensembl_Rapid_GeneBuild", "Ensembl_Rapi
         "comparator_class": cls, "n_pairs": k, "n_orders": int(sub["order"].nunique()),
         "total_micro15_loci": int(sub["n_micro15_matched"].sum()),
         "total_norm60_loci": int(sub["n_norm60_matched"].sum()),
-        "mean_micro15_drop_pct": round(float(sub["fwd_micro15_dropped_pct"].mean()), 2),
-        "median_micro15_drop_pct": round(float(sub["fwd_micro15_dropped_pct"].median()), 2),
-        "min_micro15_drop_pct": round(float(sub["fwd_micro15_dropped_pct"].min()), 2),
-        "max_micro15_drop_pct": round(float(sub["fwd_micro15_dropped_pct"].max()), 2),
-        "mean_norm60_drop_pct": round(float(sub["fwd_norm60_dropped_pct"].mean()), 2),
+        "mean_micro15_drop_pct": round(float(np.mean(mic_arr)), 2),
+        "median_micro15_drop_pct": round(float(np.median(mic_arr)), 2),
+        "min_micro15_drop_pct": round(float(np.min(mic_arr)), 2),
+        "max_micro15_drop_pct": round(float(np.max(mic_arr)), 2),
+        "mean_norm60_drop_pct": round(float(np.mean(nrm_arr)), 2),
         "mean_delta_pp": round(float(np.mean(diffs)), 2),
         "median_delta_pp": round(float(np.median(diffs)), 2),
         "win_count": f"{wins}/{k}",
         "p_signflip": p_sf,
         "p_wilcoxon": p_wilc,
-        "mean_comp_non_m_pct": round(float(sub["rev_micro15_non_m_pct"].mean()), 2),
-        "mean_rev_refseq_drop_m_only_pct": round(float(sub["rev_refseq_dropped_m_only_pct"].mean()), 2),
+        "mean_comp_non_m_pct": round(float(np.mean(nonm_arr)), 2),
+        "mean_rev_refseq_drop_m_only_pct": round(float(np.mean(revm_arr)), 2),
     })
 df_pipe_sum = pd.DataFrame(pipe_rows)
 df_pipe_sum.to_csv(os.path.join(RES_DIR, "m2_pipeline_class_summary.csv"), index=False)
@@ -200,15 +223,21 @@ for lbl, s in [
     ("Ensembl_Rapid_GeneBuild_19", df_ps[df_ps["comparator_class"] == "Ensembl_Rapid_GeneBuild"]),
     ("Ensembl_Rapid_BRAKER_1", df_ps[df_ps["comparator_class"] == "Ensembl_Rapid_BRAKER"]),
 ]:
-    diffs = (s["fwd_micro15_dropped_pct"] - s["fwd_norm60_dropped_pct"]).values
+    mic_arr = np.array([exact_pair_rates[pid]["mic_drop"] for pid in s["pair_id"]], dtype=float)
+    nrm_arr = np.array([exact_pair_rates[pid]["nrm_drop"] for pid in s["pair_id"]], dtype=float)
+    diffs = np.array([exact_pair_rates[pid]["delta_pp"] for pid in s["pair_id"]], dtype=float)
+    nonm_arr = np.array([exact_pair_rates[pid]["rev_non_m"] for pid in s["pair_id"]], dtype=float)
+    revm_arr = np.array([exact_pair_rates[pid]["rev_drop_m"] for pid in s["pair_id"]], dtype=float)
     sens_rows.append({
         "subgroup": lbl, "n_pairs": len(s), "n_orders": int(s["order"].nunique()),
-        "mean_micro15_drop_pct": round(float(s["fwd_micro15_dropped_pct"].mean()), 2),
-        "median_micro15_drop_pct": round(float(s["fwd_micro15_dropped_pct"].median()), 2),
-        "mean_norm60_drop_pct": round(float(s["fwd_norm60_dropped_pct"].mean()), 2),
+        "mean_micro15_drop_pct": round(float(np.mean(mic_arr)), 2),
+        "median_micro15_drop_pct": round(float(np.median(mic_arr)), 2),
+        "mean_norm60_drop_pct": round(float(np.mean(nrm_arr)), 2),
         "mean_delta_pp": round(float(np.mean(diffs)), 2),
         "win_count": f"{int(np.sum(diffs > 0))}/{len(s)}",
         "p_signflip": exact_signflip_p(diffs) if len(s) >= 2 else np.nan,
+        "mean_comp_non_m_pct": round(float(np.mean(nonm_arr)), 2),
+        "mean_rev_refseq_drop_m_only_pct": round(float(np.mean(revm_arr)), 2),
     })
 df_sens = pd.DataFrame(sens_rows)
 df_sens.to_csv(os.path.join(RES_DIR, "m2_pipeline_subgroup_sensitivity.csv"), index=False)
