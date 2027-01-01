@@ -192,7 +192,10 @@ def main():
     sp65 = pd.read_csv(os.path.join(RES_DIR, "m1_species_microexon_summary.csv"))
 
     # Pan-insect 65-species RefSeq reference baselines (strictly from Module 1)
-    ref65_med_m15 = float(sp65["pct_micro_1to15"].median())
+    # S30 used the original three-decimal percentage calibration. S1 now
+    # exports six decimals for species-level reporting. Keep the S30 scale
+    # stable and leave the higher-precision input file untouched.
+    ref65_med_m15 = round(float(sp65["pct_micro_1to15"].median()), 3)
     ref65_med_ph0_m15 = float((100.0 * sp65["n_ph0_3to15"] / sp65["n_multi_cds"]).median())
     ref65_med_cpr_m15 = float(sp65["cpr_pct"].median())
     print(f"Pan-insect 65-species RefSeq baselines: m15={ref65_med_m15:.2f}%, ph0_m15={ref65_med_ph0_m15:.2f}%, CPR_m15={ref65_med_cpr_m15:.2f}%")
